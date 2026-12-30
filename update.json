@@ -1,0 +1,15 @@
+{
+  "versionCode": 14,
+  "latestVersion": "1.3.14",
+  "minVersion": "",
+  "title": "Update Available",
+  "updateMessage": "Notes v1.3.14 is ready to install.",
+  "forceUpdate": false,
+  "whatsNew": [
+    "chore: publish updates to public Notes-Releases, shrink launcher logo, rebrand internal Veil strings to Notes, fix crop dialog layout"
+  ],
+  "updateUrl": "https://raw.githubusercontent.com/bfactuals/Notes-Releases/main/Notes-arm64-v8a.apk",
+  "fallbackBrowserUrl": "https://github.com/bfactuals/Notes-Releases",
+  "sha256": "242eba14e36b4bbcb09ed15e3205b9215019d8cf89bdcafec12a6c8e7bc7d21b",
+  "publishedAt": "2026-12-30T18:14:40Z"
+}
